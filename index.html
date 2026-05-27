@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliia Store | E-Commerce Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav>
+            <h1>Aliia Store</h1>
+            <a href="#cart" class="cart-link">Cart: <span id="cart-count">0</span></a>
+        </nav>
+        <section class="hero-content">
+            <h2>Simple E-Commerce Website</h2>
+            <p>A clean online store project built with HTML, CSS, and JavaScript.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </section>
+    </header>
+
+    <main>
+        <section id="products" class="products-section">
+            <h2>Featured Products</h2>
+            <p class="section-text">Choose your favorite items and add them to your shopping cart.</p>
+            <div class="product-grid" id="product-list"></div>
+        </section>
+
+        <section id="cart" class="cart-section">
+            <h2>Shopping Cart</h2>
+            <div id="cart-items" class="cart-items">
+                <p class="empty-cart">Your cart is empty.</p>
+            </div>
+            <div class="cart-summary">
+                <h3>Total: $<span id="total-price">0.00</span></h3>
+                <button onclick="clearCart()" class="clear-btn">Clear Cart</button>
+                <button onclick="checkout()" class="checkout-btn">Checkout</button>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>About This Project</h2>
+            <p>
+                This project demonstrates programming skills such as arrays, objects,
+                functions, event handling, DOM manipulation, and dynamic price calculation.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Aliia Asangazieva | STEM105 Midterm Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
